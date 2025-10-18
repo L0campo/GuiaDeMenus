@@ -2,3 +2,8 @@
 
 **descripcion:** es una comida muy conocida por ser muy diversa
 ---
+
+# PALATOS PRINCIPALES
+
+- Dumplings 
+- pato pekines
