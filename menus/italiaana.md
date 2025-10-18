@@ -7,3 +7,8 @@
 
 - pasta
 - pizza
+
+## BEBIDAS
+
+- agua
+- gaseosa 
