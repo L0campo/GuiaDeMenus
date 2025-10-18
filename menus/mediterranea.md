@@ -7,3 +7,8 @@
 
 - pescados
 - ensaladas
+
+## BEBIDAS
+
+- agua
+- gaseosa 
