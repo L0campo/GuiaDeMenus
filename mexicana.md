@@ -7,3 +7,7 @@
 
 - tacos
 - chilaquiles
+## BEBIDAS
+
+- agua
+- gaseosa 
