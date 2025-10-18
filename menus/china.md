@@ -1,1 +1,4 @@
 # MENU COMIDA CHINA
+
+**descripcion:** es una comida muy conocida por ser muy diversa
+---
