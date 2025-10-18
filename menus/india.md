@@ -13,4 +13,4 @@
 - agua
 - gaseosa 
 
-*consejo:* se cordial 
+*consejo:* se mas conversador
