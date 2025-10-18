@@ -2,3 +2,8 @@
 
 **descripcion:** es una comida muy conocida por ser muy particular
 ---
+
+# PALATOS PRINCIPALES
+
+- curry 
+- biryani
